@@ -1,12 +1,12 @@
 <!DOCTYPE html>
-<html lang="sv">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width">
-<title>Bergets järn</title>
-<meta name="description" content="Ladda ner betan för Windows.">
-<meta property="og:title" content="Bergets järn">
-<meta property="og:description" content="Ladda ner betan för Windows och spela med en kompis.">
+<title>The Mountain's Iron</title>
+<meta name="description" content="Download the beta for Windows.">
+<meta property="og:title" content="The Mountain's Iron">
+<meta property="og:description" content="Download the beta for Windows and play with a friend.">
 <meta property="og:image" content="https://ryngmarks.github.io/bergets-jarn-updates/delning.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#1c1a20">
@@ -45,39 +45,39 @@ li p{color:var(--svag)}
 <body>
 <header class="topp">
  <div>
-  <h1>Bergets järn</h1>
-  <p>Tre hjältar, fyra bitar stulet järn och ett berg som vill ha dem tillbaka. Spela ensam eller tillsammans med en kompis.</p>
+  <h1>The Mountain's Iron</h1>
+  <p>You wash ashore with nothing. Build up a village, forge your weapon and head down into the mountain. Play alone or with a friend.</p>
  </div>
  <div>
-  <a class="hamta" id="hamta" href="https://raw.githubusercontent.com/Ryngmarks/bergets-jarn-updates/main/Bergets-jarn-launcher.exe">Ladda ner för Windows</a>
-  <p id="info">Beta<span id="version"></span>. Launchern är 18 MB och hämtar resten av spelet.</p>
-  <p id="mobil" hidden>Spelet går bara på Windows. Öppna den här sidan på din dator.</p>
+  <a class="hamta" id="hamta" href="https://raw.githubusercontent.com/Ryngmarks/bergets-jarn-updates/main/Bergets-jarn-launcher.exe">Download for Windows</a>
+  <p id="info">Beta<span id="version"></span>. The launcher is 18 MB and downloads the rest of the game.</p>
+  <p id="mobil" hidden>The game only runs on Windows. Open this page on your computer.</p>
  </div>
 </header>
 <section>
- <h2>Så kommer du igång</h2>
+ <h2>Getting started</h2>
  <ol>
-  <li><strong>Starta filen du laddade ner.</strong><p>Lägg den gärna på skrivbordet, för det är den du startar spelet med nästa gång också.</p></li>
-  <li><strong>Säger Windows att appen är okänd, klicka på Mer information och sedan Kör ändå.</strong><p>Varningen kommer för att betan inte är signerad. Kan webbläsaren inte lita på filen väljer du Behåll.</p></li>
-  <li><strong>Tryck på Installera och sedan på Spela.</strong><p>Launchern hämtar nya versioner av sig själv. Dina sparfiler påverkas inte.</p></li>
+  <li><strong>Run the file you downloaded.</strong><p>Keep it somewhere handy, like your desktop. You start the game with it every time.</p></li>
+  <li><strong>If Windows says it protected your PC, click More info and then Run anyway.</strong><p>You see this because the beta isn’t signed. If your browser warns about the file, choose Keep.</p></li>
+  <li><strong>Click Install, then Play.</strong><p>The launcher downloads new versions by itself. Your saves are not affected.</p></li>
  </ol>
 </section>
 <section class="sno">
  <div class="par">
   <div>
-   <h2>Spela tillsammans</h2>
+   <h2>Play together</h2>
    <ol>
-    <li>Öppna launchern båda två, så att ni har samma version.</li>
-    <li>Den ena väljer Spela med en kompis, Var host, och skickar koden som visas.</li>
-    <li>Den andra väljer Gå med och klistrar in koden.</li>
-    <li>Frågar Windows om brandväggen, välj Tillåt på båda datorerna.</li>
+    <li>Both of you open the launcher, so that you have the same version.</li>
+    <li>One of you chooses Play with a friend, then Host a game, and sends the code.</li>
+    <li>The other chooses Join a game and pastes the code.</li>
+    <li>If Windows asks about the firewall, choose Allow on both computers.</li>
    </ol>
   </div>
-  <img src="tillsammans.jpg" width="1280" height="720" alt="Två hjältar slåss i snön på Fjället" loading="lazy">
+  <img src="tillsammans.jpg" width="1280" height="720" alt="Two friends sailing home in the boat they built together" loading="lazy">
  </div>
 </section>
 <section id="nyheter" hidden>
- <h2>Nytt i spelet</h2>
+ <h2>What’s new</h2>
  <div id="nytt"></div>
 </section>
 <script>
@@ -89,7 +89,7 @@ li p{color:var(--svag)}
   const n=document.getElementById('nytt');
   for(const v of l.slice(0,4)){
    const h=el('h3',v.version),u=document.createElement('ul');
-   h.append(el('span',new Date(v.datum+'T12:00').toLocaleDateString('sv-SE',{day:'numeric',month:'long'})));
+   h.append(el('span',new Date(v.datum+'T12:00').toLocaleDateString('en-GB',{day:'numeric',month:'long'})));
    u.append(...v.rader.map(r=>el('li',r)));
    n.append(h,u);
   }

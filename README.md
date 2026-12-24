@@ -1,13 +1,13 @@
-# Bergets järn
+# The Mountain's Iron
 
-Allt om hur du laddar ner och spelar finns på [sidan för spelet](https://ryngmarks.github.io/bergets-jarn-updates/).
+Everything about downloading and playing is on [the game's page](https://ryngmarks.github.io/bergets-jarn-updates/).
 
-Nedladdningar av betan för Windows. Här finns bara färdiga versioner, ingen källkod.
+Beta downloads for Windows. This repository only holds finished versions, no source code.
 
-**[Ladda ner launchern](https://raw.githubusercontent.com/Ryngmarks/bergets-jarn-updates/main/Bergets-jarn-launcher.exe)**, lägg den till exempel på skrivbordet och starta den. Den hämtar spelet och håller det uppdaterat.
+**[Download the launcher](https://raw.githubusercontent.com/Ryngmarks/bergets-jarn-updates/main/Bergets-jarn-launcher.exe)**, put it on your desktop, for example, and run it. It downloads the game and keeps it up to date.
 
-Säger Windows att appen är okänd: klicka på Mer information och sedan Kör ändå. Det kommer för att launchern inte är signerad.
+If Windows says it protected your PC, click More info and then Run anyway. You see this because the launcher isn't signed.
 
-Spelet läggs i `%LOCALAPPDATA%\Bergets-jarn`. Sparfilerna ligger för sig och påverkas inte av uppdateringar.
+The game is installed in `%LOCALAPPDATA%\Bergets-jarn`. Your saves are kept separately and are not affected by updates.
 
-Typsnitten är Alegreya, se `LICENS-typsnitt.txt`.
+The typefaces are Alegreya, see `LICENS-typsnitt.txt`.
