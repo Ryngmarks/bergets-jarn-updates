@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>Bergets järn</title>
+<meta name="description" content="Ladda ner betan för Windows.">
+<meta property="og:title" content="Bergets järn">
+<meta property="og:description" content="Ladda ner betan för Windows och spela med en kompis.">
+<meta property="og:image" content="https://ryngmarks.github.io/bergets-jarn-updates/delning.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1c1a20">
+<link rel="icon" href="ikon.png">
+<style>
+@font-face{font-family:Rubrik;src:url(AlegreyaSC-ExtraBold.woff2);font-display:swap}
+@font-face{font-family:Brod;font-weight:500;src:url(AlegreyaSans-Medium.woff2);font-display:swap}
+@font-face{font-family:Brod;font-weight:700;src:url(AlegreyaSans-Bold.woff2);font-display:swap}
+*{box-sizing:border-box;min-width:0;margin:0}
+:root{color-scheme:dark;--text:#f5ecd9;--svag:#cbc0a9;--jarn:#ff9a3c;--ljus:#ffc98f;--mork:#1d140c;--botten:#1c1a20;--sida:max(5vw,18px)}
+body{background:var(--botten);color:var(--text);font:500 19px/1.5 Brod,Calibri,sans-serif;font-feature-settings:"lnum"}
+h1,h2{font-family:Rubrik,Georgia,serif;font-weight:400;line-height:1.05;text-wrap:balance}
+h1{font-size:clamp(46px,8vw,84px);text-shadow:0 2px 14px #0008}
+h2{font-size:clamp(30px,4vw,42px);margin-bottom:22px}
+a{color:var(--ljus)}
+.topp{min-height:min(92svh,860px);display:flex;flex-direction:column;justify-content:space-between;padding:clamp(28px,6vh,64px) var(--sida);
+ background:linear-gradient(#1c1a2000 72%,var(--botten)),linear-gradient(90deg,#131319d9,#13131900 62%),url(bakgrund.jpg) 62% 60%/cover}
+.topp p{max-width:27em;margin-top:12px;text-shadow:0 1px 8px #000a}
+.hamta{display:inline-block;background:var(--jarn);color:var(--mork);font-weight:700;font-size:27px;line-height:1.2;text-decoration:none;padding:17px 34px;
+ --k:11px;clip-path:polygon(var(--k) 0,calc(100% - var(--k)) 0,100% var(--k),100% calc(100% - var(--k)),calc(100% - var(--k)) 100%,var(--k) 100%,0 calc(100% - var(--k)),0 var(--k))}
+.hamta:hover{background:var(--ljus)}
+a:focus-visible{outline:3px solid var(--text);outline-offset:4px}.hamta:focus-visible{background:var(--text)}
+.liten{color:var(--svag);font-size:17px}
+section{padding:clamp(36px,5vw,64px) var(--sida)}
+section>*{max-width:1180px;margin-inline:auto}
+ol,ul{padding-left:1.25em}li{margin-bottom:10px}li::marker{color:var(--jarn);font-weight:700}
+li p{color:var(--svag)}
+.par{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(24px,4vw,56px);align-items:center}
+.par img{width:100%;height:auto;display:block}
+.sno{background:#22303f}
+#nytt h3{font-size:21px;margin-top:20px}#nytt h3 span{color:var(--svag);font-weight:500;margin-left:10px}#nytt h3:first-child{margin-top:0}
+#nytt ul{margin-top:6px}#nytt li{margin-bottom:3px}
+@media(max-width:760px){.par{grid-template-columns:minmax(0,1fr)}.topp{background-position:0 0,0 0,74% 50%}}
+</style>
+</head>
+<body>
+<header class="topp">
+ <div>
+  <h1>Bergets järn</h1>
+  <p>Tre hjältar, fyra bitar stulet järn och ett berg som vill ha dem tillbaka. Spela ensam eller tillsammans med en kompis.</p>
+ </div>
+ <div>
+  <a class="hamta" id="hamta" href="https://raw.githubusercontent.com/Ryngmarks/bergets-jarn-updates/main/Bergets-jarn-launcher.exe">Ladda ner för Windows</a>
+  <p id="info">Beta<span id="version"></span>. Launchern är 18 MB och hämtar resten av spelet.</p>
+  <p id="mobil" hidden>Spelet går bara på Windows. Öppna den här sidan på din dator.</p>
+ </div>
+</header>
+<section>
+ <h2>Så kommer du igång</h2>
+ <ol>
+  <li><strong>Starta filen du laddade ner.</strong><p>Lägg den gärna på skrivbordet, för det är den du startar spelet med nästa gång också.</p></li>
+  <li><strong>Säger Windows att appen är okänd, klicka på Mer information och sedan Kör ändå.</strong><p>Varningen kommer för att betan inte är signerad. Kan webbläsaren inte lita på filen väljer du Behåll.</p></li>
+  <li><strong>Tryck på Installera och sedan på Spela.</strong><p>Launchern hämtar nya versioner av sig själv. Dina sparfiler påverkas inte.</p></li>
+ </ol>
+</section>
+<section class="sno">
+ <div class="par">
+  <div>
+   <h2>Spela tillsammans</h2>
+   <ol>
+    <li>Öppna launchern båda två, så att ni har samma version.</li>
+    <li>Den ena väljer Spela med en kompis, Var host, och skickar koden som visas.</li>
+    <li>Den andra väljer Gå med och klistrar in koden.</li>
+    <li>Frågar Windows om brandväggen, välj Tillåt på båda datorerna.</li>
+   </ol>
+  </div>
+  <img src="tillsammans.jpg" width="1280" height="720" alt="Två hjältar slåss i snön på Fjället" loading="lazy">
+ </div>
+</section>
+<section id="nyheter" hidden>
+ <h2>Nytt i spelet</h2>
+ <div id="nytt"></div>
+</section>
+<script>
+{
+ if(!/Windows/.test(navigator.userAgent)) document.getElementById('mobil').hidden=false;
+ const el=(t,s)=>{const e=document.createElement(t);e.textContent=s;return e};
+ fetch('nyheter.json').then(r=>r.json()).then(l=>{
+  document.getElementById('version').textContent=' '+l[0].version;
+  const n=document.getElementById('nytt');
+  for(const v of l.slice(0,4)){
+   const h=el('h3',v.version),u=document.createElement('ul');
+   h.append(el('span',new Date(v.datum+'T12:00').toLocaleDateString('sv-SE',{day:'numeric',month:'long'})));
+   u.append(...v.rader.map(r=>el('li',r)));
+   n.append(h,u);
+  }
+  document.getElementById('nyheter').hidden=false;
+ }).catch(()=>{});
+}
+</script>
+</body>
+</html>
