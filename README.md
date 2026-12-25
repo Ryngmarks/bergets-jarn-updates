@@ -1,4 +1,4 @@
-# The Mountain's Iron
+# Ironwight
 
 Everything about downloading and playing is on [the game's page](https://ryngmarks.github.io/bergets-jarn-updates/).
 
